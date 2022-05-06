@@ -1,4 +1,4 @@
-GCD requires a JAVA_HOME environment variable
+The GCD configurator requires a JAVA_HOME environment variable to be set.
 
 # Linux
 See [https://openjdk.java.net/install/](https://openjdk.java.net/install/)
