@@ -19,3 +19,5 @@
 ## Changeμ
 <img src="https://user-images.githubusercontent.com/100148373/167151220-10a4623e-61c4-4014-a1f7-c642b54b15c9.png" data-canonical-src="https://user-images.githubusercontent.com/100148373/167151220-10a4623e-61c4-4014-a1f7-c642b54b15c9.png" width="30%"/>
 
+# Plots
+![plot](https://user-images.githubusercontent.com/100148373/167151851-0a5f1deb-2c2f-4ada-a12f-9622abbee814.png)
