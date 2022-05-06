@@ -1,6 +1,18 @@
 # Model
 ![gcd-model](https://user-images.githubusercontent.com/100148373/167151521-3488c00c-5552-4919-8216-0488d42ee1b2.png)
 
+## Transform Button
+Example of the transform button:
+
+Before:
+
+<img src="https://user-images.githubusercontent.com/100148373/167154987-a7d15a76-6b1b-4f29-8a80-a76400a500be.png" data-canonical-src="https://user-images.githubusercontent.com/100148373/167154987-a7d15a76-6b1b-4f29-8a80-a76400a500be.png" width="50%"/>
+
+After:
+
+<img src="https://user-images.githubusercontent.com/100148373/167154994-f6809fdc-9efa-41cd-8b87-45da7f2e300b.png" data-canonical-src="https://user-images.githubusercontent.com/100148373/167154994-f6809fdc-9efa-41cd-8b87-45da7f2e300b.png" width="50%"/>
+
+
 ## Algebraic variables
 ```
 Algebraic variables are used to be substituted in agent utility functions and constraint conditions.
