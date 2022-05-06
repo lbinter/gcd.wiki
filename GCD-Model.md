@@ -1,14 +1,31 @@
 # Model
 ![gcd-model](https://user-images.githubusercontent.com/100148373/167151521-3488c00c-5552-4919-8216-0488d42ee1b2.png)
+
 ## Algebraic variables
+```
+Algebraic variables are used to be substituted in agent utility functions and constraint conditions.
+Warning: may not contain cyclic dependencies to other algebraic variables.
+Use transform button to format function to correct mathematica string.
+```
 <img src="https://user-images.githubusercontent.com/100148373/167148960-8a5234dd-0396-4635-ae02-a25909a742bb.png" data-canonical-src="https://user-images.githubusercontent.com/100148373/167148960-8a5234dd-0396-4635-ae02-a25909a742bb.png" width="50%"/>
 
 ## Agents
+```
+Agent names should only contain capital letters.
+```
 <img src="https://user-images.githubusercontent.com/100148373/167150089-73561cef-3da3-4637-af68-005ea9cdfba2.png" data-canonical-src="https://user-images.githubusercontent.com/100148373/167150089-73561cef-3da3-4637-af68-005ea9cdfba2.png" width="50%"/>
 
 ### Utility function
+```
+Use transform button to format utility function to correct mathematica string.
+```
+
 ## Constraint
 <img src="https://user-images.githubusercontent.com/100148373/167150187-d23c179d-783a-407f-b837-c3ccef6ee7ef.png" data-canonical-src="https://user-images.githubusercontent.com/100148373/167150187-d23c179d-783a-407f-b837-c3ccef6ee7ef.png" width="50%"/>
+
+```
+Use transform button to format condition to correct mathematica string.
+```
 
 ## Differential variables
 <img src="https://user-images.githubusercontent.com/100148373/167150920-3366bc18-15b7-4625-aa25-1f3368f1ea5c.png" data-canonical-src="https://user-images.githubusercontent.com/100148373/167150920-3366bc18-15b7-4625-aa25-1f3368f1ea5c.png" width="50%"/>
@@ -21,3 +38,8 @@
 
 # Plots
 ![plot](https://user-images.githubusercontent.com/100148373/167151851-0a5f1deb-2c2f-4ada-a12f-9622abbee814.png)
+```
+Add algebraic variables, agents or differential variables by clicking them from the upper choosing lists.
+If the checkbox is checked for an algebraic variable, all depending differential variables are also added to the plot.
+If the checkbox is checked for an agent, all depending algebraic variables and differential variables are also added to the plot.
+```
