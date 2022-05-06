@@ -10,5 +10,6 @@ See [https://openjdk.java.net/install/](https://openjdk.java.net/install/)
 
 * Environment variables
 * System variables -> New... ->
-* Variable Name:  JAVA_HOME   || Variable Value: Path to OpenJDK
+  - Variable Name:  JAVA_HOME
+  - Variable Value: Path to OpenJDK
 * System variables -> Path -> Edit... -> New -> "%JAVA_HOME%\bin"
