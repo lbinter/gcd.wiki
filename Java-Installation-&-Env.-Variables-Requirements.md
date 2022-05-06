@@ -1,5 +1,6 @@
-The GCD configurator requires a JAVA_HOME environment variable to be set.
-To help 
+The GCD configurator requires a JAVA_HOME environment variable to be set.\
+For an simple example to add an environment variable see below.\
+ For further help please google "setting environment variable in windows / linux
 
 # Linux
 See [https://openjdk.java.net/install/](https://openjdk.java.net/install/)
@@ -18,4 +19,11 @@ See [https://openjdk.java.net/install/](https://openjdk.java.net/install/)
   - Click Ok to save
 <img src="https://user-images.githubusercontent.com/100148373/167168210-6122fcc3-ac39-4ee1-899a-e6f74edb63f2.png" data-canonical-src="https://user-images.githubusercontent.com/100148373/167168210-6122fcc3-ac39-4ee1-899a-e6f74edb63f2.png" width="30%"/>
 
-* System variables -> Path -> Edit... -> New -> "%JAVA_HOME%\bin"
+* Add JAVA_HOME to the _Windows Path_ variable
+  - System variables -> 
+  - Path -> 
+  - Edit... -> 
+  - New -> "%JAVA_HOME%\bin"
+
+<img src="https://user-images.githubusercontent.com/100148373/167168454-c84b05bf-ab0c-4dbd-8788-8d486c6cd728.png" data-canonical-src="https://user-images.githubusercontent.com/100148373/167168454-c84b05bf-ab0c-4dbd-8788-8d486c6cd728.png" width="30%"/>
+<img src="https://user-images.githubusercontent.com/100148373/167168809-59946a0e-380e-47b3-a04d-8a79fc1ed8c1.png" data-canonical-src="https://user-images.githubusercontent.com/100148373/167168809-59946a0e-380e-47b3-a04d-8a79fc1ed8c1.png" width="30%"/>
