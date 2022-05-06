@@ -15,4 +15,7 @@ See [https://openjdk.java.net/install/](https://openjdk.java.net/install/)
 * System variables -> New... ->
   - Variable Name:  JAVA_HOME
   - Variable Value: Path to OpenJDK
+  - Click Ok to save
+<img src="https://user-images.githubusercontent.com/100148373/167168210-6122fcc3-ac39-4ee1-899a-e6f74edb63f2.png" data-canonical-src="https://user-images.githubusercontent.com/100148373/167168210-6122fcc3-ac39-4ee1-899a-e6f74edb63f2.png" width="30%"/>
+
 * System variables -> Path -> Edit... -> New -> "%JAVA_HOME%\bin"
