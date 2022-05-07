@@ -4,7 +4,8 @@
 
 ## Transform Button
 Algebraic variables, agents, constraints and differential variables contain a transform button.\
-This transform function will format the given function string to a readable mathematica formatted string.
+This transform button will format the given function string to a readable mathematica formatted string.\
+It should be used every time the text field right of it is changed.
 ### Example
 
 Before:
