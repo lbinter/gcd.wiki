@@ -114,3 +114,5 @@ The default values are displayed greyed out in the user interface. You can overw
 <br><br>
 <img src="https://user-images.githubusercontent.com/100148373/167263759-7f23fa11-a226-4135-891d-b885249bd3b5.png" data-canonical-src="https://user-images.githubusercontent.com/100148373/167263759-7f23fa11-a226-4135-891d-b885249bd3b5.png" width="50%"/>
 
+# GCD Example Files
+You can download the models from the paper at github: [GCD Examples](https://github.com/lbinter/gcd-examples)
