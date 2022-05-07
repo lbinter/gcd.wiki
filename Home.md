@@ -78,5 +78,11 @@ If the checkbox is checked for an agent, all depending algebraic variables and d
 ![plot](https://user-images.githubusercontent.com/100148373/167151851-0a5f1deb-2c2f-4ada-a12f-9622abbee814.png)
 
 # Generating Mathematica
-![generate-mathematica](https://user-images.githubusercontent.com/100148373/167262990-63c4aeb4-0cd0-497e-9983-4c32c5429da2.png)
+To open the mathematica generation user interface click on the GCD button.\
+If there are any problems detected within the model the warning tab will be automatically shown.\
+If no problems are detected the mathematica tab is automatically selected.\
+To generate a mathematica file simply click on **generate ** for desired mathematica file (ndsolve, modelica or control file).\
+The mathematica file will automatically opened after generation.
+<br><br>
+<img src="https://user-images.githubusercontent.com/100148373/167262990-63c4aeb4-0cd0-497e-9983-4c32c5429da2.png" data-canonical-src="https://user-images.githubusercontent.com/100148373/167262990-63c4aeb4-0cd0-497e-9983-4c32c5429da2.png" width="50%"/>
 
