@@ -1,5 +1,6 @@
 # The GCD Configurator
-
+* [The GCD Configurator](https://github.com/lbinter/gcd/wiki#the-gcd-configurator)
+* [Plots](https://github.com/lbinter/gcd/wiki#plots)
 ### Screenshot of an GCD Configurator
 ![gcd-model](https://user-images.githubusercontent.com/100148373/167151521-3488c00c-5552-4919-8216-0488d42ee1b2.png)
 
@@ -73,3 +74,7 @@ If the checkbox is checked for an algebraic variable, all depending differential
 If the checkbox is checked for an agent, all depending algebraic variables and differential variables are also added to the plot.
 
 ![plot](https://user-images.githubusercontent.com/100148373/167151851-0a5f1deb-2c2f-4ada-a12f-9622abbee814.png)
+
+# Generating Mathematica
+![generate-mathematica](https://user-images.githubusercontent.com/100148373/167262990-63c4aeb4-0cd0-497e-9983-4c32c5429da2.png)
+
