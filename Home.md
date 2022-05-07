@@ -3,6 +3,7 @@
 * [Plots](https://github.com/lbinter/gcd/wiki#plots)
 * [Generating Mathematica](https://github.com/lbinter/gcd/wiki#generating-mathematica)
 * [Automatic Plot Styles](https://github.com/lbinter/gcd/wiki#automatic-plot-styles)
+* [GCD Example Files](https://github.com/lbinter/gcd/wiki#gcd-example-files)
 <br><br>
 ### Screenshot of an GCD Configurator
 ![gcd-model](https://user-images.githubusercontent.com/100148373/167151521-3488c00c-5552-4919-8216-0488d42ee1b2.png)
@@ -115,4 +116,4 @@ The default values are displayed greyed out in the user interface. You can overw
 <img src="https://user-images.githubusercontent.com/100148373/167263759-7f23fa11-a226-4135-891d-b885249bd3b5.png" data-canonical-src="https://user-images.githubusercontent.com/100148373/167263759-7f23fa11-a226-4135-891d-b885249bd3b5.png" width="50%"/>
 
 # GCD Example Files
-You can download the models from the paper at github: [GCD Examples](https://github.com/lbinter/gcd-examples)
+You can download example models from github: [GCD Examples](https://github.com/lbinter/gcd-examples)
