@@ -94,11 +94,18 @@ If the checkbox is checked for an agent, all depending algebraic variables and d
 # Generating Mathematica
 To open the mathematica generation user interface click on the GCD button.\
 If there are any problems detected within the model the warning tab will be automatically shown.\
-If no problems are detected the mathematica tab is automatically selected.\
+If no problems are detected the mathematica tab is automatically selected.
+<br><br>
 To generate a mathematica file simply click on **generate ** for desired mathematica file (ndsolve, modelica or control file).\
 The mathematica file will automatically opened after generation.
 <br><br>
+When the mathematica file is opened please use\
+ **Evaluation -> Evaluate Notebook** \
+to evaluate the program and display the plots.\
+Please ensure that **Dynamic Updating Enabled** is checked.
+<br><br>
 <img src="https://user-images.githubusercontent.com/100148373/167262990-63c4aeb4-0cd0-497e-9983-4c32c5429da2.png" data-canonical-src="https://user-images.githubusercontent.com/100148373/167262990-63c4aeb4-0cd0-497e-9983-4c32c5429da2.png" width="50%"/>
+<img src="https://user-images.githubusercontent.com/100148373/167264386-3d813ec1-5fd9-4dca-917e-225ca6bb96d1.png" data-canonical-src="https://user-images.githubusercontent.com/100148373/167264386-3d813ec1-5fd9-4dca-917e-225ca6bb96d1.png" width="50%"/>
 
 # Automatic Plot Styles
 Any edit / add mask containing a plot colour / thickness / line style field can have prefilled values from the global plot style list.\
