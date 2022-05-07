@@ -46,11 +46,26 @@ Use transform button to format condition to correct mathematica string.
 ```
 
 ## Differential variables
-The following values are used to manipulate the plot
- * Start Value
- * Min Value
- * Max Value
 
+<br>
+For differential variables you can choose different initial conditions.
+
+* Standard:
+  - Constant for initial condition.
+  - standard name prefilled: &lt;name&gt;0
+  - start/min/max values must be filled
+  - The following values are used to manipulate the plot
+    - Start Value
+    - Min Value
+    - Max Value
+* Function as initial condition.
+  - enter function as initial condition and click transform
+  - start/min/max values may not be filled
+* Automatic initial condition.
+  - initial condition and start/min/max values may not be filled
+  - mathematica tries to find a possible initial condition within limits
+
+<br>
 <img src="https://user-images.githubusercontent.com/100148373/167150920-3366bc18-15b7-4625-aa25-1f3368f1ea5c.png" data-canonical-src="https://user-images.githubusercontent.com/100148373/167150920-3366bc18-15b7-4625-aa25-1f3368f1ea5c.png" width="50%"/>
 
 ## Parameters
